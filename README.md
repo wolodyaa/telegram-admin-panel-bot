@@ -32,7 +32,7 @@ Easily integrate a hidden admin menu into your existing bot to manage users (vie
 ## 📁 Project Structure
 * `main.py` — Entry point, bot startup, and database initialization.
 * `app/handlers.py` — Handlers for commands, registration, and admin callbacks (CRUD logic).
-* `app/database.py` — Database functions (SQL queries for registration, retrieval, updates, and deletion).
+* `app/database.py` — Database functions (SQL queries for registration, retrieval, updates, and delet.
 * `app/keyboards.py` — Reply and inline keyboards (including dynamic builders for user lists).
 * `app/states.py` — FSM states for registration, deletion confirmation, editing, and searching.
 * `assets/config.py` — Configuration file with the bot token, DB path, and admin ID.
