@@ -1,4 +1,4 @@
-# 🛡️ Telegram Admin Panel Template (Aiogram 3)
+# 🛡️ Telegram Admin Panel Template in Aiogram 3
 
 A simple, secure, and fully-featured Admin Panel template for Telegram bots built with **Aiogram 3** and **SQLite**. 
 
